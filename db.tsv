@@ -18841,6 +18841,7 @@
 0c45c6	1	20781	IEEE Registration Authority
 0c45c60	2	20788	TDK SENSEI
 0c45c61	2	20780	Tianjin Umore Technology Co.，Ltd.
+0c45c62	2	20789	RADA Technologies LLC
 0c45c63	2	20782	ZEINDIA TECH PVT LTD
 0c45c64	2	20781	Nokia
 0c45c65	2	20788	Antillion Ltd
@@ -20897,6 +20898,7 @@
 18fe34	1	20609	Espressif Inc.
 18ff0f	1	16756	Intel Corporate
 18ff2e	1	16756	Shenzhen Rui Ying Da Technology Co., Ltd
+1a633a	0	20789	VSORA
 1a75fb	0	16856	AUTOSAR
 1a9021	0	19650	Physical Security Interoperability Alliance
 1aaf53	0	20298	JSC Megapolis-telecom region
@@ -27734,6 +27736,7 @@
 48836f	1	19564	EM Microelectronic
 4883b4	1	17887	GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 4883c7	1	20609	Sagemcom Broadband SAS
+488412	1	20789	NEC Platforms, Ltd.
 48849d	1	19670	Texas Instruments
 4886e8	1	16756	Microsoft Corporation
 48872d	1	17707	SHEN ZHEN DA XIA LONG QUE TECHNOLOGY CO.,LTD
@@ -30291,6 +30294,7 @@
 5c2aef	1	18797	r2p Asia-Pacific Pty Ltd
 5c2bf5	1	17328	Vivint Wireless Inc.
 5c2d08	1	19950	Subeca
+5c2d4a	1	20789	Micro-Star INTL CO., LTD.
 5c2e59	1	16756	Samsung Electronics Co.,Ltd
 5c2ed2	1	16756	ABC(XiSheng) Electronics Co.,Ltd
 5c2faf	1	19242	HomeWizard B.V.
@@ -38972,6 +38976,7 @@
 7c78b2	1	18479	Wyze Labs Inc
 7c79d4	1	20686	Network Optix, Inc.
 7c79e8	1	16861	PayRange Inc.
+7c7a0b	1	20789	Synaptics Incorporated.
 7c7a3c	1	19313	New H3C Technologies Co., Ltd
 7c7a53	1	16756	Phytrex Technology Corp.
 7c7a91	1	16756	Intel Corporate
@@ -41593,6 +41598,7 @@
 8c1f6431f	4	19948	STV Electronic GmbH
 8c1f64320	4	20549	VITREA Smart Home Technologies Ltd.
 8c1f64324	4	19158	Kinetic Technologies
+8c1f64325	4	20789	Pneumax Spa
 8c1f64326	4	20735	Famas System S.p.A. Unipersonale
 8c1f64327	4	19655	Deutescher Wetterdienst
 8c1f64328	4	18893	Com Video Security Systems Co., Ltd.
@@ -41765,6 +41771,7 @@
 8c1f643fe	4	18894	Plum sp. z.o.o.
 8c1f643ff	4	18869	UISEE(SHANGHAI) AUTOMOTIVE TECHNOLOGIES LTD.
 8c1f64402	4	19290	Integer.pl S.A.
+8c1f64403	4	20789	Wicher Digital Technik Helmut Wicher e.K.
 8c1f64405	4	20745	Digital Way
 8c1f64406	4	19276	ANDA TELECOM PVT LTD
 8c1f64407	4	20139	broadtek
@@ -42890,6 +42897,7 @@
 8c1f649e7	4	19592	MicroPilot Inc.
 8c1f649e8	4	19264	GHM Messtechnik GmbH
 8c1f649ea	4	20045	MSolutions
+8c1f649eb	4	20789	Breas Medical AB
 8c1f649ec	4	19459	Specialized Communications Corp.
 8c1f649ed	4	20752	Sotech Development Pvt. Ltd.
 8c1f649ee	4	20584	Möbus Engineering GmbH
@@ -43849,6 +43857,7 @@
 8c1f64eef	4	18800	AiUnion Co.,Ltd
 8c1f64ef0	4	19650	Sonendo Inc
 8c1f64ef1	4	18794	BIOTAGE GB LTD
+8c1f64ef3	4	20789	Pneumax Spa
 8c1f64ef4	4	19941	Mediaport Systems Ltd
 8c1f64ef5	4	19460	Sigma Defense Systems LLC
 8c1f64ef6	4	20759	UNCOMMON GROUP INC

@@ -9228,7 +9228,7 @@
 00235d	1	16756	Cisco Systems, Inc
 00235e	1	16756	Cisco Systems, Inc
 00235f	1	16756	Silicon Micro Sensors GmbH
-002360	1	16756	Lookit Technology Co., Ltd
+002360	1	20790	SHENZHEN ZHEREN TECHNOLOGY CO., LTD.
 002361	1	16756	Unigen Corporation
 002362	1	16756	Goldline Controls
 002363	1	16918	Zhuhai Raysharp Technology Co.,Ltd
@@ -18851,6 +18851,7 @@
 0c45c69	2	20787	Freckle Technologies, Inc
 0c45c6a	2	20788	ASTRALINK TECHNOLOGIES PVT LTD
 0c45c6b	2	20781	Hefei BOE Vision-electronic Technology Co.,Ltd.
+0c45c6c	2	20790	LambdaConcept
 0c45c6d	2	20781	Shenzhen Jingheng Digital Technology Co., Ltd.
 0c469d	1	16756	MS Sedco
 0c473d	1	16756	Hitron Technologies. Inc
@@ -19070,6 +19071,7 @@
 0c938f	1	18569	GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 0c93a5	1	20040	eero inc.
 0c93fb	1	16756	BNS Solutions
+0c93fd	1	20790	Amazon Technologies Inc.
 0c9505	1	19319	The Chamberlain Group, Inc
 0c9515	1	19913	Palltronics, Inc.
 0c9541	1	17759	CHIPSEA TECHNOLOGIES (SHENZHEN) CORP.
@@ -20833,6 +20835,7 @@
 18e29f	1	16996	vivo Mobile Communication Co., Ltd.
 18e2c2	1	16963	Samsung Electronics Co.,Ltd
 18e3bc	1	16861	TCT mobile ltd
+18e4f3	1	20790	Cisco Meraki
 18e671	1	20252	Apple, Inc.
 18e728	1	16756	Cisco Systems, Inc
 18e777	1	18835	vivo Mobile Communication Co., Ltd.
@@ -23288,6 +23291,7 @@
 2c52af	1	18598	HUAWEI TECHNOLOGIES CO.,LTD
 2c532b	1	19649	TCT mobile ltd
 2c534a	1	16756	Shenzhen Winyao Electronic Limited
+2c539d	1	20790	Amazon Technologies Inc.
 2c53d7	1	18822	Sonova AG
 2c542d	1	16756	Cisco Systems, Inc
 2c5491	1	17389	Microsoft Corporation
@@ -24926,6 +24930,7 @@
 382dd1	1	16756	Samsung Electronics Co.,Ltd
 382de8	1	16756	Samsung Electronics Co.,Ltd
 382fb0	1	20431	GD Midea Air-Conditioning Equipment Co.,Ltd.
+38300a	1	20790	Mellanox Technologies, Inc.
 3830f9	1	17734	LG Electronics (Mobile Communications)
 38315a	1	19464	Rinnai
 3831ac	1	16756	WEG
@@ -25982,6 +25987,7 @@
 401175e	2	18090	NIBBLE
 4011c3	1	18881	Samsung Electronics Co.,Ltd
 4011dc	1	16756	Sonance
+401233	1	20790	ZHEJIANG DAHUA TECHNOLOGYCO.,LTD
 401277	1	20553	Microsoft Corporation
 4012e4	1	16756	Compass-EOS
 4013d9	1	16756	Global ES
@@ -26853,6 +26859,7 @@
 40d855ee6	8	16676	Narinet, Inc.
 40d95a	1	19054	AMPAK Technology,Inc.
 40da5c	1	19739	Apple, Inc.
+40daf5	1	20790	Mellanox Technologies, Inc.
 40dc9d	1	17626	HAJEN
 40dca5	1	18383	Huawei Device Co., Ltd.
 40ddd1	1	18425	Beautiful Card Corporation
@@ -29514,6 +29521,7 @@
 54a104	1	19993	OPTOWL Co.,Ltd
 54a245	1	19936	Digisol Systems Limited
 54a274	1	16756	Cisco Systems, Inc
+54a2c2	1	20790	Mellanox Technologies, Inc.
 54a31b	1	16756	Shenzhen Linkworld Technology Co,.LTD
 54a356	1	20654	Annapurna labs
 54a3fa	1	16756	BQT Solutions (Australia)Pty Ltd
@@ -29792,7 +29800,7 @@
 5835d9	1	16756	Cisco Systems, Inc
 583653	1	19479	Apple, Inc.
 5836de	1	20714	HZC Skyverse(Chongqing)Microelectronics Co., Ltd
-583879	1	17348	RICOH COMPANY, LTD.
+583879	1	20790	RICOH COMPANY, LTD.
 5838dc	1	20788	SHEN ZHEN TENDA TECHNOLOGY CO.,LTD
 583bc2	1	19676	Silicon Laboratories
 583bd9	1	17450	Fiberhome Telecommunication Technologies Co.,LTD
@@ -31824,6 +31832,7 @@
 64fd29	1	19649	Zhejiang Dahua Technology Co., Ltd.
 64fd96	1	20578	Sagemcom Broadband SAS
 64fe15	1	19741	Flaircomm Microelectronics,Inc.
+64ff06	1	20790	Cisco Meraki
 64ff0a	1	20350	WNC Corporation
 680125	1	20719	Amazon Technologies Inc.
 680235	1	17173	Konten Networks Inc.
@@ -39999,6 +40008,7 @@
 845234	1	20090	Juniper Networks
 8453cd	1	20291	China Mobile Group Device Co.,Ltd.
 8454df	1	18487	Huawei Device Co., Ltd.
+8454fd	1	20790	Accton Technology Corporation USA
 8455a5	1	16756	Samsung Electronics Co.,Ltd
 84569c	1	16756	Coho Data, Inc.,
 845733	1	17996	Microsoft Corporation
@@ -41677,6 +41687,7 @@
 8c1f64383	4	20698	Urbidermis, S.L. (VAT ESB66435017)
 8c1f64384	4	19527	Tango Tango
 8c1f64385	4	18850	Multilane Inc
+8c1f64386	4	20790	BRX Sistemas Indústria e Comércio LTDA
 8c1f64387	4	19235	OMNIVISION
 8c1f64388	4	19670	MB connect line GmbH Fernwartungssysteme
 8c1f6438a	4	20020	All Points Broadband
@@ -41705,6 +41716,7 @@
 8c1f643a4	4	18737	QLM Technology Ltd
 8c1f643a5	4	20564	TECHMOVERS SYSTEMS INDIA LIMITED
 8c1f643a7	4	20621	FormFactor
+8c1f643a8	4	20790	Hiwin Mikrosystem Corp.
 8c1f643ac	4	19108	Benison Tech
 8c1f643ad	4	18815	TowerIQ
 8c1f643af	4	19327	PSA Technology Ltda.
@@ -41919,6 +41931,7 @@
 8c1f644c4	4	20102	Innovative Industries
 8c1f644c6	4	20767	Shengli Technologies
 8c1f644c7	4	18780	SBS SpA
+8c1f644c8	4	20790	Cailabs
 8c1f644c9	4	19653	Apantac LLC
 8c1f644ca	4	19993	North Building Technologies Limited
 8c1f644cb	4	20760	Haoyu Intelligent Technonlogy
@@ -41982,6 +41995,7 @@
 8c1f64518	4	19236	Wagner Group GmbH
 8c1f64519	4	19969	SHENZHEN GW TECHNOLOGY CO.,LTD
 8c1f6451a	4	19901	TELE Haase Steuergeräte Ges.m.b.H
+8c1f6451b	4	20790	Seisgadget Ltd.
 8c1f6451c	4	20559	JS Tech Co., Ltd.
 8c1f6451e	4	20528	Owl Home Inc.
 8c1f64521	4	18926	MP-SENSOR GmbH
@@ -43802,6 +43816,7 @@
 8c1f64ea3	4	20749	Newtouch Electronics (Shanghai) Co., LTD.
 8c1f64ea6	4	20103	Dial Plan Limited
 8c1f64ea8	4	19286	Zumbach Electronic AG
+8c1f64ea9	4	20790	I.S.A. - Altanova group srl
 8c1f64eaa	4	18843	KB Modul, LLC
 8c1f64eac	4	18753	Miracle Healthcare, Inc.
 8c1f64ead	4	19975	Messung Systems Pvt Ltd
@@ -48260,6 +48275,7 @@ a8d88a	1	16756	Wyconn
 a8da01	1	17511	Shenzhen NUOLIJIA Digital Technology Co.,Ltd
 a8da0c	1	18520	SERVERCOM (INDIA) PRIVATE LIMITED
 a8db03	1	17905	SAMSUNG ELECTRO-MECHANICS(THAILAND)
+a8dc0f	1	20790	Mellanox Technologies, Inc.
 a8dc5a	1	19119	Digital Watchdog
 a8dd9f	1	20378	Quectel Wireless Solutions Co.,Ltd.
 a8ddbc	1	20686	Tuya Smart Inc.

@@ -17583,6 +17583,7 @@
 044ac6	1	18373	Aipon Electronics Co., Ltd
 044ba5	1	19674	SHENZHEN MERCURY COMMUNICATION TECHNOLOGIES CO.,LTD.
 044bb1	1	19860	Huawei Device Co., Ltd.
+044bc5	1	20797	Welink Robotics Technology (Shenzhen) Co., Ltd.
 044bed	1	16756	Apple, Inc.
 044bff	1	16756	GuangZhou Hedy Digital Technology Co., Ltd
 044cef	1	16756	Fujian Sanao Technology Co.,Ltd
@@ -20413,6 +20414,7 @@
 1834af	1	19445	Kaon Group Co., Ltd.
 1835d1	1	20012	Commscope
 183672	1	18486	Shaoxing ShunChuang Technology CO.,LTD
+183690	1	20797	Shanghai Panelmate Electronics Co.,Ltd
 1836fc	1	16756	Elecsys International Corporation
 183825	1	16756	Wuhan Lingjiu High-tech Co.,Ltd.
 183864	1	16756	CAP-TECH INTERNATIONAL CO., LTD.
@@ -22699,6 +22701,7 @@
 284430	1	19573	Arcade Communications Ltd.
 2844f4	1	19942	Honor Device Co., Ltd.
 2845ac	1	19978	Huawei Device Co., Ltd.
+284747	1	20797	GSD VIET NAM TECHNOLOGY COMPANY LIMITED
 2847aa	1	16756	Nokia Corporation
 284846	1	16756	GridCentric Inc.
 2848e7	1	18367	Huawei Device Co., Ltd.
@@ -25908,6 +25911,7 @@
 3cecef	1	18010	Super Micro Computer, Inc.
 3cef11	1	20780	HUAWEI TECHNOLOGIES CO.,LTD
 3cef42	1	19411	TCT mobile ltd
+3cef59	1	20797	Beijing Xiaomi Mobile Software Co., Ltd
 3cef8c	1	17022	Zhejiang Dahua Technology Co., Ltd.
 3cefa5	1	20392	CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
 3cf011	1	17851	Intel Corporate
@@ -28995,6 +28999,7 @@
 50a0bf	1	16756	Alba Fiber Systems Inc.
 50a132	1	18062	Shenzhen MiaoMing  Intelligent Technology Co.,Ltd
 50a1f3	1	19566	Huawei Device Co., Ltd.
+50a3d5	1	20797	Microchip Technology Inc.
 50a4c8	1	16756	Samsung Electronics Co.,Ltd
 50a4d0	1	17086	IEEE Registration Authority
 50a4d00	2	18206	TRAXENS
@@ -31692,6 +31697,7 @@
 64b5c6	1	17310	Nintendo Co.,Ltd
 64b5f2	1	19139	Samsung Electronics Co.,Ltd
 64b623	1	18801	Schrack Seconet Care Communication GmbH
+64b640	1	20797	Bouffalo Lab (Nanjing) Co., Ltd.
 64b64a	1	16756	ViVOtech, Inc.
 64b708	1	20609	Espressif Inc.
 64b853	1	16756	Samsung Electronics Co.,Ltd
@@ -32524,6 +32530,7 @@
 6c4907	1	18058	Intelligent Security Systems (ISS)
 6c49c1	1	17431	o2ones Co., Ltd.
 6c4a39	1	16756	BITA
+6c4a68	1	20797	SKY UK LIMITED
 6c4a74	1	18584	AERODISK LLC
 6c4a85	1	18250	Apple, Inc.
 6c4b7f	1	16756	Vossloh-Schwabe Deutschland GmbH
@@ -34290,7 +34297,7 @@
 70b3d53fb	4	18010	Liberty Reach
 70b3d53fc	4	18282	TangRen C&S CO., Ltd
 70b3d53fd	4	18460	NaraControls Inc
-70b3d53fe	4	18766	Siemens Industry Software Inc.
+70b3d53fe	4	20796	Siemens Industry Software Inc.
 70b3d53ff	4	16849	Hydra Controls
 70b3d54	16	0	
 70b3d5400	4	17467	Vtron Pty Ltd
@@ -41017,6 +41024,7 @@
 8c192de	2	17038	Elcon AB
 8c1952	1	20349	Amazon Technologies Inc.
 8c19b5	1	18660	Arcadyan Corporation
+8c1a47	1	20797	Liteon Technology Corporation
 8c1a50	1	19660	China Mobile Group Device Co.,Ltd.
 8c1abf	1	16772	Samsung Electronics Co.,Ltd
 8c1af3	1	19455	Shenzhen Gooxi Information Security CO.,Ltd.
@@ -41561,6 +41569,7 @@
 8c1f642b9	4	20644	Ultrasonic Engineering Co., Ltd.
 8c1f642bb	4	19278	Chakra Technology Ltd
 8c1f642bc	4	19669	DEUTA Werke GmbH
+8c1f642bd	4	20797	SEVENSTAX GmbH
 8c1f642bf	4	19784	Gogo Business Aviation
 8c1f642c0	4	20210	Tieline Research Pty Ltd
 8c1f642c2	4	18906	TEX COMPUTER SRL
@@ -41647,6 +41656,7 @@
 8c1f64332	4	19649	NEXET LLC
 8c1f64334	4	19493	OutdoorLink
 8c1f64338	4	19649	Rheingold Heavy LLC
+8c1f64339	4	20797	European Engineering & Consultancy Ltd
 8c1f6433c	4	19523	HUBRIS TECHNOLOGIES PRIVATE LIMITED
 8c1f6433d	4	19790	ARROW (CHINA) ELECTRONICS TRADING CO., LTD.
 8c1f6433e	4	20768	SCANMEG
@@ -41732,7 +41742,7 @@
 8c1f64398	4	19426	Software Systems Plus
 8c1f6439a	4	19220	Golding Audio Ltd
 8c1f6439b	4	19676	Deviceworx Technologies Inc.
-8c1f6439c	4	20621	HBTECH
+8c1f6439c	4	20796	Breas Medical AB
 8c1f6439e	4	19243	Abbott Diagnostics Technologies AS
 8c1f6439f	4	20417	Guangzhou Beizeng Information Technology Co.,Ltd
 8c1f643a0	4	20689	Faraday4T
@@ -42205,7 +42215,7 @@
 8c1f6460e	4	18811	ICT International
 8c1f6460f	4	20410	SAEL SRL
 8c1f64610	4	19251	Beijing Zhongzhi Huida Technology Co., Ltd
-8c1f64611	4	18767	Siemens Industry Software Inc.
+8c1f64611	4	20796	Siemens Industry Software Inc.
 8c1f64613	4	20787	Open System Solutions Limited
 8c1f64614	4	20573	Instawork
 8c1f64616	4	20173	DEUTA Werke GmbH
@@ -42229,6 +42239,7 @@
 8c1f6462e	4	20754	ViewSonic Corp
 8c1f6462f	4	20382	Pro Design Electronic GmbH
 8c1f64631	4	19705	HAIYANG OLIX CO.,LTD.
+8c1f64632	4	20797	Di-Nikko Engineering Co., Ltd.
 8c1f64633	4	20573	Gyros Protein Technologies AB
 8c1f64634	4	19019	AML
 8c1f64636	4	19362	Europe Trade
@@ -42408,6 +42419,7 @@
 8c1f6471b	4	19356	Adasky Ltd.
 8c1f6471c	4	20466	NEBERO SYSTEMS PRIVATE LIMTED
 8c1f6471d	4	19789	Epigon spol. s r.o.
+8c1f6471e	4	20797	ATrack Technology Inc.
 8c1f64720	4	19961	Hangzhou Huasu Technology CO., LTD.
 8c1f64721	4	19063	M/S MILIND RAMACHANDRA RAJWADE
 8c1f64722	4	19765	Artome Oy
@@ -42491,6 +42503,7 @@
 8c1f64783	4	20388	VMA GmbH
 8c1f64784	4	20382	MAYSUN CORPORATION
 8c1f64787	4	18913	Tabology
+8c1f64788	4	20797	SURUGA SEIKI CO.,LTD.
 8c1f64789	4	20047	DEUTA Werke GmbH
 8c1f6478b	4	20342	SENSO2ME NV
 8c1f6478f	4	19285	Connection Systems
@@ -43824,6 +43837,7 @@
 8c1f64e80	4	20588	Power Electronics Espana, S.L.
 8c1f64e81	4	20630	Sunair Electronics
 8c1f64e82	4	20474	SMITEC S.p.A.
+8c1f64e84	4	20797	HEMONA ELECTROACOUSTICS PRIVATE LIMITED
 8c1f64e86	4	19280	ComVetia AG
 8c1f64e87	4	20186	CHEMI-CON
 8c1f64e88	4	20040	SiFive Inc
@@ -43895,6 +43909,7 @@
 8c1f64ee0	4	20634	CEM Ltd
 8c1f64ee1	4	19376	PuS GmbH und Co. KG
 8c1f64ee3	4	19948	SICHUAN HUACUN ZHIGU TECHNOLOGY CO.,LTD
+8c1f64ee4	4	20797	Siemens Industry Software Inc.
 8c1f64ee6	4	19276	LYNKX
 8c1f64ee7	4	20769	CIAB Tech, LLC
 8c1f64ee8	4	18787	Global Organ Group B.V.
@@ -43909,6 +43924,7 @@
 8c1f64ef4	4	19941	Mediaport Systems Ltd
 8c1f64ef5	4	19460	Sigma Defense Systems LLC
 8c1f64ef6	4	20759	UNCOMMON GROUP INC
+8c1f64ef7	4	20797	Jonas services, s.r.o.
 8c1f64ef8	4	19165	Northwest Central Indiana Community Partnerships Inc dba Wabash Heartland Innovation Network (WHIN)
 8c1f64efb	4	18977	WARECUBE,INC
 8c1f64efc	4	20686	LonTen Technology（BeiJing）Co.,LTD.
@@ -48617,6 +48633,7 @@ ac6bac	1	16756	Jenny Science AG
 ac6c90	1	18818	Samsung Electronics Co.,Ltd
 ac6e1a	1	17274	SHENZHEN GONGJIN ELECTRONICS CO.,LT
 ac6f4f	1	16756	Enspert Inc
+ac6f73	1	20797	Beijing Xiaomi Mobile Software Co., Ltd
 ac6fbb	1	16756	TATUNG Technology Inc.
 ac6fd9	1	16756	Valueplus Inc.
 ac710c	1	17893	China Mobile Group Device Co.,Ltd.
@@ -49277,6 +49294,7 @@ b0c5932	2	20794	MB SRL
 b0c5933	2	20792	Rongmeng Yueshi (Shanghai) Sports Technology Co., Ltd.
 b0c5934	2	20792	LANDERT Group AG
 b0c5935	2	20792	Lens Technology (Xiangtan) Co.,Ltd
+b0c5936	2	20797	Ganzhou Lingganxin Technology Co., Ltd.
 b0c5937	2	20792	Shenzhen Macloud Intelligent Technology Co.,Ltd
 b0c5938	2	20791	ShenZhen Rti-Tek co., Ltd.
 b0c5939	2	20792	FlexHome.Energy GmbH
@@ -54736,6 +54754,7 @@ d89d67	1	16756	Hewlett Packard
 d89db9	1	16756	eMegatech International Corp.
 d89e3f	1	17450	Apple, Inc.
 d89e61	1	18115	Huawei Device Co., Ltd.
+d89e81	1	20797	SKY UK LIMITED
 d89ed4	1	18403	Fiberhome Telecommunication Technologies Co.,LTD
 d89ef3	1	17310	Dell Inc.
 d8a011	1	18709	WiZ

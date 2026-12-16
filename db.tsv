@@ -27213,7 +27213,10 @@
 4472ac	1	19808	AltoBeam Inc.
 4473d6	1	17254	Logitech
 44746c	1	19426	Sony Corporation
+44754c	1	20802	IEEE Registration Authority
 44754c0	2	20801	Guangzhou Felicity Solar Technology Co., Ltd
+44754c2	2	20802	Zenali Innovative Technologies Private Limted
+44754c3	2	20802	Triorail Bahnfunk GmbH
 44754c5	2	20801	Nuance Hearing Ltd.
 44754c6	2	20801	Brown Bear Technologies, LLC.
 44754c8	2	20801	Shenzhen RimeLynx Technology Co., Ltd.
@@ -27694,6 +27697,7 @@
 485e0ee	2	19927	ELOOM SYSTEM
 485f08	1	20621	TP-LINK TECHNOLOGIES CO.,LTD.
 485f2d	1	19919	Amazon Technologies Inc.
+485f85	1	20802	Juniper Networks
 485f99	1	17695	Cloud Network Technology (Samoa) Limited
 485fdf	1	19563	zte corporation
 48605f	1	17559	LG Electronics (Mobile Communications)
@@ -30212,7 +30216,7 @@
 58ed99	1	19935	zte corporation
 58eece	1	16756	Icon Time Systems
 58ef68	1	18079	Belkin International Inc.
-58f102	1	16756	BLU Products Inc.
+58f102	1	20802	BLU Products Inc
 58f2fc	1	18383	Huawei Device Co., Ltd.
 58f387	1	19168	Airios
 58f39c	1	16756	Cisco Systems, Inc
@@ -41449,6 +41453,7 @@
 8c1f641fc	4	20284	Yu Heng Electric CO. TD
 8c1f641fe	4	19262	Burk Technology
 8c1f641ff	4	20346	ReCar LLC DBA Slate Auto
+8c1f642	16	0	
 8c1f64200	4	20794	Power Electronics Espana, S.L.
 8c1f64201	4	19549	Hiwin Mikrosystem Corp.
 8c1f64203	4	19703	ENTOSS Co.,Ltd
@@ -42703,6 +42708,7 @@
 8c1f6486a	4	19258	VisionTools Bildanalyse Systeme GmbH
 8c1f6486b	4	20224	NYIEN-YI TECHNOLOGY(ZHUHAI)CO.,LTD.
 8c1f6486c	4	19786	Abbott Diagnostics Technologies AS
+8c1f6486d	4	20802	Potter Electric Signal Company
 8c1f6486f	4	19585	NewEdge Signal Solutions LLC
 8c1f64870	4	20231	Chengdu Xiuwei TechnologyDevelopment Co., Ltd
 8c1f64871	4	20185	ENTE Sp. z o.o.
@@ -44558,6 +44564,7 @@
 8cc8f4e	2	17109	Evaporcool Solutions
 8cc9e9	1	19782	Huawei Device Co., Ltd.
 8ccb14	1	19471	TBS GmbH
+8ccb49	1	20802	Juniper Networks
 8ccbdf	1	19046	FOXCONN INTERCONNECT TECHNOLOGY
 8ccd55	1	20165	EM Microelectronic
 8ccda2	1	16756	ACTP, Inc.
@@ -44707,6 +44714,7 @@
 901564c	2	19760	LINAK A/S
 901564d	2	19761	Jiangsu Kangjie Data Co., Ltd.
 901564e	2	19762	Guiyag Electrlcal Control Equipment Co.,Ltd
+901583	1	20802	InnoCAT Ltd.
 9016ba	1	18342	HUAWEI TECHNOLOGIES CO.,LTD
 901711	1	17066	Hagenuk Marinekommunikation GmbH
 90173f	1	18304	HUAWEI TECHNOLOGIES CO.,LTD
@@ -45474,6 +45482,7 @@
 948854	1	16756	Texas Instruments
 94885e	1	16831	Surfilter Network Technology Co., Ltd.
 948978	1	20305	Apple, Inc.
+948a9f	1	20802	Zabidou Pty Ltd
 948ac6	1	18313	Realme Chongqing Mobile Telecommunications Corp.,Ltd.
 948b03	1	16756	EAGET Innovation and Technology Co., Ltd.
 948b93	1	19899	Xiaomi Communications Co Ltd
@@ -49224,6 +49233,7 @@ b098bc	1	18494	Huawei Device Co., Ltd.
 b09928	1	17817	FUJITSU LIMITED
 b0995a	1	19620	HUAWEI TECHNOLOGIES CO.,LTD
 b099d7	1	18977	Samsung Electronics Co.,Ltd
+b09a0e	1	20802	TSN Lab, Inc.
 b09ae2	1	16756	STEMMER IMAGING GmbH
 b09bd4	1	16756	GNH Software India Private Limited
 b09c18	1	20558	Shenzhen Taichi Technology Limited
@@ -51416,6 +51426,7 @@ c0cbf1	1	18008	Mobiwire Mobiles (NingBo) Co., LTD
 c0cc42	1	18681	Sichuan Tianyi Comheart Telecom Co.,LTD
 c0ccf8	1	16772	Apple, Inc.
 c0cdd6	1	20278	Espressif Inc.
+c0cea4	1	20802	BLU Products Inc
 c0cecd	1	16756	Apple, Inc.
 c0cf64	1	20424	Hangzhou Zenith Electron Co.,Ltd
 c0cfa3	1	16756	Creative Electronics & Software, Inc.
@@ -52278,6 +52289,7 @@ c84d34	1	18648	LIONS Taiwan Technology Inc.
 c84d44	1	18758	Shenzhen Jiapeng Huaxiang Technology Co.,Ltd
 c84f0e	1	18115	Integrated Device Technology (Malaysia) Sdn. Bhd.
 c84f86	1	17828	Sophos Ltd
+c85091	1	20802	Performance Drone Works
 c850ce	1	17975	HUAWEI TECHNOLOGIES CO.,LTD
 c850e9	1	17348	Raisecom Technology CO., LTD
 c85142	1	18681	Samsung Electronics Co.,Ltd
@@ -52998,7 +53010,7 @@ cc7669	1	16756	SEETECH
 cc77c9	1	19167	Fiberhome Telecommunication Technologies Co.,LTD
 cc785f	1	17450	Apple, Inc.
 cc78ab	1	16756	Texas Instruments
-cc794a	1	16756	BLU Products Inc.
+cc794a	1	20802	BLU Products Inc
 cc79b8	1	20630	Lunar Energy
 cc79cf	1	16918	SHENZHEN RF-LINK TECHNOLOGY CO.,LTD.
 cc79d7	1	19170	Cisco Systems, Inc
@@ -54621,6 +54633,7 @@ d84710	1	16756	Sichuan Changhong Electric Ltd.
 d84732	1	20621	TP-LINK TECHNOLOGIES CO.,LTD.
 d8478f	1	19370	Microchip Technology Inc.
 d847bb	1	18591	Huawei Device Co., Ltd.
+d8488e	1	20802	Hutchison International
 d848ee	1	16756	Hangzhou Xueji Technology Co., Ltd.
 d8490b	1	16756	HUAWEI TECHNOLOGIES CO.,LTD
 d8492f	1	16756	CANON INC.

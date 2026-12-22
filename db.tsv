@@ -10488,6 +10488,7 @@
 0036fe	1	16756	SuperVision
 00376d	1	16756	Murata Manufacturing Co., Ltd.
 0037b7	1	20609	Sagemcom Broadband SAS
+0037cc	1	20808	AltoBeam Inc.
 0038df	1	17021	Cisco Systems, Inc
 003969	1	19486	Air-Weigh Incorporated
 003a7d	1	16831	Cisco Systems, Inc
@@ -16800,6 +16801,7 @@
 00cc3f	1	17577	Universal Electronics, Inc.
 00ccfc	1	16780	Cisco Systems, Inc
 00cd90	1	19985	MAS Elektronik AG
+00cde5	1	20808	Juniper Networks
 00cdfe	1	16756	Apple, Inc.
 00ce30	1	18789	Express LUCK Industrial Ltd.
 00ce39	1	20762	MeLE Technologies(Shenzhen)Co.,Ltd.
@@ -18983,6 +18985,7 @@
 0c756c	1	16756	Anaren Microwave, Inc.
 0c75bd	1	16756	Cisco Systems, Inc
 0c75d2	1	19471	Hangzhou Hikvision Digital Technology Co.,Ltd.
+0c7718	1	20808	AltoBeam Inc.
 0c771a	1	17450	Apple, Inc.
 0c7955	1	20081	Hui Zhou Gaoshengda Technology Co.,LTD
 0c7a15	1	18158	Intel Corporate
@@ -23306,6 +23309,7 @@
 2c4dde	1	18891	TECNO MOBILE LIMITED
 2c4e7d	1	18079	Chunghua Intelligent Network Equipment Inc.
 2c4f52	1	17981	Cisco Systems, Inc
+2c4f8b	1	20808	GN A/S
 2c5089	1	16756	Shenzhen Kaixuan Visual Technology Co.,Limited
 2c52af	1	18598	HUAWEI TECHNOLOGIES CO.,LTD
 2c532b	1	19649	TCT mobile ltd
@@ -24375,6 +24379,7 @@
 343dc4	1	16935	BUFFALO.INC
 343e25	1	20025	OHSUNG
 343ea4	1	18444	Ring LLC
+344086	1	20808	Silicon Laboratories
 3440b5	1	16756	IBM
 34415d	1	17431	Intel Corporate
 3441a8	1	17881	ER-Telecom
@@ -25234,6 +25239,7 @@
 38b19ec	2	17828	Gesellschaft industrieller Technologien
 38b19ed	2	17828	Dallas Delta Corporation
 38b19ee	2	17851	ShenZhen ShuaiXian Electronic Equipment Co.Ltd
+38b1b6	1	20808	Shanghai Yuxun Network Technology Co., Ltd.
 38b1db	1	16756	Hon Hai Precision Ind. Co.,Ltd.
 38b3f7	1	18640	Huawei Device Co., Ltd.
 38b4d3	1	20581	BSH Hausgeräte GmbH
@@ -28228,6 +28234,7 @@
 4c56df	1	18038	Targus US LLC
 4c5739	1	19580	Samsung Electronics Co.,Ltd
 4c57ca	1	16861	Apple, Inc.
+4c5803	1	20808	NXP Semiconductors Taiwan Ltd.
 4c5a40	1	20794	CIG SHANGHAI CO LTD
 4c5bb3	1	19676	Silicon Laboratories
 4c5cdf	1	19166	ITEL MOBILE LIMITED
@@ -29960,6 +29967,7 @@
 5869f9	1	16756	Fusion Transactive Ltd.
 586ab1	1	18079	Hangzhou H3C Technologies Co., Limited
 586b14	1	17783	Apple, Inc.
+586b45	1	20808	Silicon Laboratories
 586c25	1	18666	Intel Corporate
 586d0c	1	20615	Hewlett Packard Enterprise
 586d67	1	19179	Intel Corporate
@@ -31428,6 +31436,7 @@
 641225	1	16756	Cisco Systems, Inc
 641236	1	19473	Vantiva USA LLC
 641269	1	20012	Commscope
+6412aa	1	20808	Fiberhome Telecommunication Technologies Co.,LTD
 641331	1	17626	Bosch Car Multimedia (Wuhu) Co. Ltd.
 64135a	1	19168	Itectra A/S
 64136c	1	17052	zte corporation
@@ -38452,6 +38461,7 @@
 787264c	2	18863	Comcast-SRL
 787264d	2	18860	QT systems ab
 787264e	2	18872	Heltec Automation
+78736b	1	20808	NXP Semiconductors Taiwan Ltd.
 787462	1	20635	Intel Corporate
 78753e	1	20200	Apple, Inc.
 787689	1	19258	eero inc.
@@ -42220,6 +42230,7 @@
 8c1f645bd	4	19510	MPT-Service project
 8c1f645be	4	19529	Benchmark Electronics BV
 8c1f645bf	4	20118	SUS Corporation
+8c1f645c1	4	20808	CreevX
 8c1f645c3	4	19580	R3Vox Ltd
 8c1f645c4	4	19891	Cooltera Limited
 8c1f645c5	4	20012	Active Research Limited
@@ -42302,6 +42313,7 @@
 8c1f64625	4	19104	Stresstech OY
 8c1f64626	4	19139	CSIRO
 8c1f64627	4	20262	ibg Prüfcomputer GmbH
+8c1f6462a	4	20808	Mistral Solutions Pvt Ltd
 8c1f6462c	4	19492	Hangzhou EasyXR Advanced Technology Co., Ltd.
 8c1f6462d	4	19304	Embeddded Plus Plus
 8c1f6462e	4	20754	ViewSonic Corp
@@ -42684,6 +42696,7 @@
 8c1f64814	4	20062	DTI SRL
 8c1f64816	4	19970	PalmSens BV
 8c1f64817	4	19081	nke marine electronics
+8c1f64818	4	20808	Carestream Dental LLC
 8c1f64819	4	19996	WARECUBE, INC.
 8c1f6481a	4	18982	Gemini Electronics B.V.
 8c1f6481b	4	20264	Potter Electric Signal Co. LLC
@@ -43684,6 +43697,7 @@
 8c1f64d3f	4	20208	Schnoor Industrieelektronik GmbH
 8c1f64d40	4	18943	Breas Medical AB
 8c1f64d42	4	19384	YUYAMA MFG Co.,Ltd
+8c1f64d43	4	20808	SecuEdge network technology private limited
 8c1f64d44	4	18929	Monarch Instrument
 8c1f64d46	4	19356	End 2 End Technologies
 8c1f64d48	4	20395	Private
@@ -45983,7 +45997,7 @@
 98415c	1	18073	Nintendo Co.,Ltd
 984246	1	16756	SOL INDUSTRY PTE., LTD
 984265	1	20578	Sagemcom Broadband SAS
-9842ab	1	20376	GN Hearing A/S
+9842ab	1	20808	GN A/S
 9842f5	1	20717	Apple, Inc.
 9843da	1	16756	INTERTECH
 9843fa	1	18697	Intel Corporate
@@ -48348,7 +48362,7 @@ a8a5e2	1	17039	MSF-Vathauer Antriebstechnik GmbH & Co KG
 a8a648	1	16935	Qingdao Hisense Communications Co.,Ltd.
 a8a668	1	19426	zte corporation
 a8a795	1	16756	Hon Hai Precision Ind. Co.,Ltd.
-a8a913	1	19838	GN Hearing A/S
+a8a913	1	20808	GN A/S
 a8aa7c	1	19124	Huawei Device Co., Ltd.
 a8ab18	1	20769	Tuya Smart Inc.
 a8abb5	1	19110	Apple, Inc.
@@ -49791,6 +49805,7 @@ b46e10	1	19979	vivo Mobile Communication Co., Ltd.
 b46f2d	1	18402	Wahoo Fitness
 b46f78	1	20668	ACCTON TECHNOLOGY CORPORATION
 b47064	1	19004	Samsung Electronics Co.,Ltd
+b4717e	1	20808	Hangzhou Hikvision Digital Technology Co.,Ltd.
 b472d4	1	20423	zte corporation
 b47356	1	16756	Hangzhou Treebear Networking Co., Ltd.
 b47443	1	16772	Samsung Electronics Co.,Ltd
@@ -53118,7 +53133,7 @@ cc874a	1	18444	Nokia
 cc8826	1	17943	LG Innotek
 cc88c7	1	19808	Hewlett Packard Enterprise
 cc895e	1	18614	HUAWEI TECHNOLOGIES CO.,LTD
-cc896c	1	18741	GN Hearing A/S
+cc896c	1	20808	GN A/S
 cc89fd	1	16756	Nokia Corporation
 cc8a84	1	20042	Huawei Device Co., Ltd.
 cc8c17	1	19782	ITEL MOBILE LIMITED
@@ -55154,11 +55169,15 @@ dc3757	1	17684	Integrated Device Technology (Malaysia) Sdn. Bhd.
 dc37d2	1	16756	Hunan HKT Electronic Technology Co., Ltd
 dc38e1	1	16841	Juniper Networks
 dc3918	1	20806	IEEE Registration Authority
+dc39180	2	20808	WUHAN ENVOVE INFORMATION TECHNOLOGY CO.,LTD
 dc39181	2	20806	Spectrum Camera Solutions
 dc39182	2	20806	Chamsys Ltd
+dc39183	2	20808	astTECS Communications Private Limited
 dc39184	2	20806	DEBIX TECHNOLOGY INC
 dc39185	2	20807	TIKMANY TELESYSTEMS PVT LTD
+dc39187	2	20808	CoolPoint Co., Ltd.
 dc39189	2	20806	Hexing Electrical Co.,Ltd.
+dc3918a	2	20808	Versa Controls Measurement Technologies Private Limited
 dc3918c	2	20805	Yancheng Ruisuan Electronic Technology Co.,Ltd.
 dc396f	1	18004	AVM Audiovisuelles Marketing und Computersysteme GmbH
 dc3979	1	17684	Cisco Systems, Inc
@@ -55197,6 +55216,7 @@ dc4517	1	20012	Commscope
 dc4546	1	19649	Intel Corporate
 dc45b8	1	19311	Apple, Inc.
 dc4628	1	19102	Intel Corporate
+dc47c8	1	20808	Fiberhome Telecommunication Technologies Co.,LTD
 dc48b2	1	17431	Baraja Pty. Ltd.
 dc4965	1	19789	DASAN Newtork Solutions
 dc49c9	1	16756	CASCO SIGNAL LTD
@@ -55499,6 +55519,7 @@ dce533e	2	17577	Giant Power Technology Biomedical Corporation
 dce541	1	20635	Apple, Inc.
 dce55b	1	18829	Google, Inc.
 dce578	1	16756	Experimental Factory of Scientific Engineering and Special Design Department
+dce580	1	20808	Juniper Networks
 dce5d8	1	19585	zte corporation
 dce650	1	20630	Extreme Networks, Inc.
 dce71c	1	16756	AUG Elektronik GmbH
@@ -58924,6 +58945,7 @@ f86fb0	1	20621	TP-LINK TECHNOLOGIES CO.,LTD.
 f86fc1	1	17528	Apple, Inc.
 f86fde	1	18164	Shenzhen Goodix Technology Co.,Ltd.
 f8710c	1	19187	Xiaomi Communications Co Ltd
+f8716a	1	20808	Fiberhome Telecommunication Technologies Co.,LTD
 f871a6	1	19630	Apple, Inc.
 f871fe	1	16756	The Goldman Sachs Group, Inc.
 f872ea	1	16756	Cisco Systems, Inc

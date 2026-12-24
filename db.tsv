@@ -22653,6 +22653,7 @@
 2834ff	1	19630	Apple, Inc.
 28353a	1	20299	HUAWEI TECHNOLOGIES CO.,LTD
 283545	1	17274	SHENZHEN CHUANGWEI-RGB ELECTRONICS CO.,LTD
+283602	1	20810	Terasys Co., Ltd.
 283613	1	18793	IEEE Registration Authority
 2836130	2	18794	Shandong SIASUN Industrial Software Research Institute Co., Ltd
 2836131	2	18800	Hi-p (Suzhou) Electronics Co,Ltd
@@ -23490,7 +23491,7 @@
 2c9eec	1	17254	Jabil Circuit Penang
 2c9efc	1	16756	CANON INC.
 2c9ffb	1	20350	WNC Corporation
-2ca02f	1	17740	Veroguard Systems Pty Ltd
+2ca02f	1	20810	Keyek, Incorporated
 2ca042	1	18367	Huawei Device Co., Ltd.
 2ca157	1	16756	acromate, Inc.
 2ca17d	1	20012	Commscope
@@ -29191,6 +29192,7 @@
 50e9df	1	18926	Quectel Wireless Solutions Co.,Ltd.
 50ead6	1	17450	Apple, Inc.
 50eb1a	1	18317	Brocade Communications Systems LLC
+50eb40	1	20810	AMD
 50eb71	1	18004	Intel Corporate
 50ebf6	1	18874	ASUSTek COMPUTER INC.
 50ec50	1	17887	Beijing Xiaomi Mobile Software Co., Ltd
@@ -33282,6 +33284,7 @@
 709383	1	16756	Intelligent Optical Network High Tech CO.,LTD.
 7093c1	1	19448	eero inc.
 7093f8	1	16756	Space Monkey, Inc.
+7095a7	1	20810	Zhanwang
 709620	1	20747	Hewlett Packard Enterprise
 709684	1	20504	Apple, Inc.
 709741	1	18695	Arcadyan Corporation
@@ -41136,6 +41139,7 @@
 8c1f64007	4	20570	INTOWN CO., LTD.
 8c1f64009	4	19223	Converging Systems Inc.
 8c1f6400a	4	19748	TaskUnite Inc. (dba AMPAworks)
+8c1f6400b	4	20810	Optaric Inc
 8c1f6400c	4	19216	Guan Show Technologe Co., Ltd.
 8c1f6400d	4	19816	T4I Sp. z o.o.
 8c1f6400e	4	20623	HAMAYAN TECHNOLOGY
@@ -41397,6 +41401,7 @@
 8c1f6415c	4	19243	TRON FUTURE TECH INC.
 8c1f6415d	4	19886	Nhoa Energy Srl
 8c1f6415e	4	18842	Dynomotion, Inc
+8c1f6415f	4	20810	COBB Tuning Products, LLC
 8c1f64162	4	20762	Texas Space Communications, Inc
 8c1f64164	4	18867	Revo - Tec GmbH
 8c1f64166	4	18745	Hikari Alphax Inc.
@@ -42213,7 +42218,7 @@
 8c1f645a1	4	20250	Breas Medical AB
 8c1f645a2	4	20528	CMI, Inc.
 8c1f645a4	4	19884	DAVE SRL
-8c1f645a5	4	20798	Condor Elektronik Scharco GmbH
+8c1f645a5	4	20811	Scharco Elektronik GmbH
 8c1f645a6	4	19508	Kinney Industries, Inc
 8c1f645a7	4	19543	RCH SPA
 8c1f645a8	4	20633	VERSABYTE DATA SYSTEMS PVT LTD
@@ -43085,6 +43090,7 @@
 8c1f64a14	4	20215	UPLUSIT
 8c1f64a15	4	20196	See All AI Inc.
 8c1f64a17	4	19935	Pneumax Spa
+8c1f64a18	4	20810	SUNRICH TECHNOLOGY LIMITED
 8c1f64a19	4	20719	Power Electronics Espana, S.L.
 8c1f64a1b	4	18999	Zilica Limited
 8c1f64a1c	4	20083	manageon
@@ -43917,6 +43923,7 @@
 8c1f64e66	4	19901	ENLESS WIRELESS
 8c1f64e68	4	19649	LHA Systems (Pty) Ltd
 8c1f64e69	4	20614	FullohmKD
+8c1f64e6a	4	20810	Boutronic
 8c1f64e6b	4	20466	Terratel Technology s.r.o.
 8c1f64e6c	4	20753	Fuse Energy
 8c1f64e6e	4	19649	HUMAN DGM. CO., LTD.
@@ -45115,7 +45122,7 @@
 90adf7	1	17310	vivo Mobile Communication Co., Ltd.
 90adfc	1	18261	Telechips, Inc.
 90ae1b	1	16756	TP-LINK TECHNOLOGIES CO.,LTD.
-90af59	1	20412	Choice IT Global LLC
+90af59	1	20811	DataLight Optics
 90afd1	1	18144	netKTI Co., Ltd
 90b021	1	20362	Intel Corporate
 90b0ed	1	16861	Apple, Inc.
@@ -53987,6 +53994,7 @@ d0dad7	1	19153	Apple, Inc.
 d0db32	1	16756	Nokia Corporation
 d0dbb7	1	18740	Casa Systems
 d0dc2c	1	19549	Cisco Systems, Inc
+d0dc38	1	20810	Nintendo Co.,Ltd
 d0dd49	1	18067	Juniper Networks
 d0dd7c	1	19478	zte corporation
 d0df9a	1	16756	Liteon Technology Corporation
@@ -55184,10 +55192,14 @@ dc39182	2	20806	Chamsys Ltd
 dc39183	2	20808	astTECS Communications Private Limited
 dc39184	2	20806	DEBIX TECHNOLOGY INC
 dc39185	2	20807	TIKMANY TELESYSTEMS PVT LTD
+dc39186	2	20810	MicroView OPTO-Electronic Co., Ltd
 dc39187	2	20808	CoolPoint Co., Ltd.
+dc39188	2	20810	SoulWorks LLC
 dc39189	2	20806	Hexing Electrical Co.,Ltd.
 dc3918a	2	20808	Versa Controls Measurement Technologies Private Limited
+dc3918b	2	20810	SHENZHEN CHUANGWEI ELECTRONIC APPLIANCE TECH CO., LTD.
 dc3918c	2	20805	Yancheng Ruisuan Electronic Technology Co.,Ltd.
+dc3918d	2	20810	IOSS GmbH
 dc396f	1	18004	AVM Audiovisuelles Marketing und Computersysteme GmbH
 dc3979	1	17684	Cisco Systems, Inc
 dc39fd	1	20726	Extreme Networks, Inc.

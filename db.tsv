@@ -19931,6 +19931,7 @@
 141ba0	1	19790	Apple, Inc.
 141bbd	1	16756	Volex Inc.
 141bf0	1	16756	Intellimedia Systems Ltd
+141d51	1	20811	OLANIX Inc.
 141f78	1	16918	Samsung Electronics Co.,Ltd
 141fba	1	16918	IEEE Registration Authority
 141fba0	2	16836	Shenzhen Mining Technology Co.,Ltd.
@@ -20524,6 +20525,7 @@
 1861c7	1	16979	lemonbeat GmbH
 18622c	1	20609	Sagemcom Broadband SAS
 1862e4	1	17695	Texas Instruments
+186352	1	20811	Arista Networks
 186472	1	19808	Hewlett Packard Enterprise
 186571	1	16756	Top Victory Electronics (Taiwan) Co., Ltd.
 186590	1	17066	Apple, Inc.
@@ -22602,6 +22604,7 @@
 28221e	1	19734	HUAWEI TECHNOLOGIES CO.,LTD
 282246	1	16756	Beijing Sinoix Communication Co., LTD
 282373	1	17382	Digita
+282399	1	20811	Zyxel Communications Corporation
 2823e2	1	20801	Feitian Technologies Co., Ltd
 2823f5	1	17887	China Mobile (Hangzhou) Information Technology Co., Ltd.
 2824c9	1	19919	Amazon Technologies Inc.
@@ -29554,6 +29557,7 @@
 549359	1	16756	SHENZHEN TWOWING TECHNOLOGIES CO.,LTD.
 549478	1	16756	Silvershore Technology Partners
 5496cb	1	20362	AMPAK Technology Inc.
+549729	1	20811	MOZ-SOURCE,SA
 549963	1	17528	Apple, Inc.
 549a11	1	16918	IEEE Registration Authority
 549a110	2	16836	Shenzhen Excera Technology Co.,Ltd.
@@ -37790,6 +37794,9 @@
 745327	1	16756	COMMSEN CO., LIMITED
 7453a8	1	18921	ACL Airshop BV
 745427	1	17218	SHENZHEN FAST TECHNOLOGIES CO.,LTD
+74546a	1	20812	IEEE Registration Authority
+74546a5	2	20811	Logic S.r.l.
+74546ac	2	20811	Bonsai Enterprises Private Limited
 74546b	1	19411	hangzhou zhiyi communication co., ltd
 74547d	1	16756	Cisco SPVTG
 745612	1	20012	Commscope
@@ -40724,6 +40731,7 @@
 887033	1	16756	Hangzhou Silan Microelectronic Inc
 88708c	1	16756	Lenovo Mobile Communication Technology Ltd.
 8870ef	1	16756	SC Professional Trading Co., Ltd.
+887170	1	20811	Arista Networks
 8871b1	1	20012	Commscope
 8871e5	1	16996	Amazon Technologies Inc.
 887384	1	16756	Toshiba
@@ -41022,6 +41030,7 @@
 8ad20f	0	19326	Pro Optix AB
 8ad85e	0	18916	GigaIO Networks, Inc.
 8ada26	0	16921	Eleven Inc.
+8adc7a	0	20811	NIPPON SEIKI CO.,LTD.
 8afb16	0	17936	TeraByte, Inc.
 8c006d	1	17450	Apple, Inc.
 8c019d	1	20203	Arista Networks
@@ -41984,6 +41993,7 @@
 8c1f64466	4	18732	Intamsys Technology Co.Ltd
 8c1f6446a	4	19237	Pharsighted LLC
 8c1f6446b	4	20528	PERSOL EXCEL HR PARTNERS CO., LTD.
+8c1f6446c	4	20811	Motsumi IOT
 8c1f6446d	4	20328	MB connect line GmbH
 8c1f6446e	4	20760	Optima Engineering INC.
 8c1f6446f	4	20754	inomatic GmbH
@@ -47945,6 +47955,7 @@ a4c74b	1	18464	Huawei Device Co., Ltd.
 a4c788	1	20194	Xiaomi Communications Co Ltd
 a4c7de	1	16756	Cambridge Industries(Group) Co.,Ltd.
 a4c7f6	1	20630	Extreme Networks, Inc.
+a4c892	1	20811	GD Midea Air-Conditioning Equipment Co.,Ltd.
 a4c939	1	18101	GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 a4caa0	1	16963	HUAWEI TECHNOLOGIES CO.,LTD
 a4cb8f	1	20609	Espressif Inc.
@@ -50674,6 +50685,7 @@ bc26c7	1	17711	Cisco Systems, Inc
 bc277a	1	20427	Samsung Electronics Co.,Ltd
 bc282c	1	16935	e-Smart Systems Pvt. Ltd
 bc2846	1	16756	NextBIT Computing Pvt. Ltd.
+bc289b	1	20811	Vehere Technologies
 bc28d6	1	16756	Rowley Associates Limited
 bc2978	1	19838	Prama Hikvision India Private Limited
 bc2a33	1	20286	Quectel Wireless Solutions Co.,Ltd.
@@ -55200,6 +55212,7 @@ dc3918a	2	20808	Versa Controls Measurement Technologies Private Limited
 dc3918b	2	20810	SHENZHEN CHUANGWEI ELECTRONIC APPLIANCE TECH CO., LTD.
 dc3918c	2	20805	Yancheng Ruisuan Electronic Technology Co.,Ltd.
 dc3918d	2	20810	IOSS GmbH
+dc3918e	2	20811	Shanghai Quality Intelligence Technology Co., Ltd.
 dc396f	1	18004	AVM Audiovisuelles Marketing und Computersysteme GmbH
 dc3979	1	17684	Cisco Systems, Inc
 dc39fd	1	20726	Extreme Networks, Inc.
